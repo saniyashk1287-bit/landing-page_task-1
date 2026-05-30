@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Navigation Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="main-nav" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo">Saniya sk<span class="logo-dot"></span></a>
+
+    <ul class="nav-links" id="nav-links" role="list">
+      <li><a href="#hero"    data-section="hero">Home</a></li>
+      <li><a href="#work"    data-section="work">Work</a></li>
+      <li><a href="#studio"  data-section="studio">Studio</a></li>
+      <li><a href="#journal" data-section="journal">Journal</a></li>
+      <li><a href="#contact" class="nav-cta" data-section="contact">Contact</a></li>
+    </ul>
+
+    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" style="position:relative;">
+    <p class="hero-eyebrow">Creative Studio · Est. 2026</p>
+    <h1 class="hero-title">Crafting<br><em>bold</em> digital<br>experiences.</h1>
+    <p class="hero-sub">We design interfaces that feel inevitable — where every detail serves the whole.</p>
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <p class="section-label">Selected Work</p>
+    <h2 class="section-title">Projects that<br>define us.</h2>
+    <div class="divider"></div>
+    <p class="section-body">From brand identities to immersive digital platforms, each project is built with intention and executed with precision.</p>
+  </section>
+
+  <!-- STUDIO -->
+  <section id="studio">
+    <p class="section-label">About</p>
+    <h2 class="section-title">A studio built<br>on obsession.</h2>
+    <div class="divider"></div>
+    <p class="section-body">We are a small team of designers and engineers who believe that great work emerges from deep focus and genuine curiosity.</p>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal">
+    <p class="section-label">Writing</p>
+    <h2 class="section-title">Ideas worth<br>sharing.</h2>
+    <div class="divider"></div>
+    <p class="section-body">Thoughts on design systems, creative process, and the spaces where craft meets technology.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <p class="section-label">Get In Touch</p>
+    <p class="section-label">Mail - saniyashk1287@gmail.com</p>
+    <h2 class="section-title">Let's build<br>something great.</h2>
+    <div class="divider"></div>
+    <p class="section-body">Have a project in mind? We'd love to hear about it. Reach out and let's start a conversation.</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
